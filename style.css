@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#navbar{
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    justify-content: space-around;
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#navbar .logo{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: aliceblue;
+
+}
+
+#navbar .menu{
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+
+}
+
+#navbar .menu a:hover{
+    color: aquamarine;
+}
+
+#hero {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    background-color: rgb(67, 149, 243);
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: white;
+}
+
+#hero{
+    font-size: 2rem;
+    margin-bottom: 0.1rem;
+}
+
+#hero .highlight{
+    color: blueviolet;
+}
+
+#hero .tagline{
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.btn{
+    display: inline-block;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.1s ease;
+}
+
+.btn-primary{
+    background-color: aqua;
+    color: black;
+}
+
+.btn-primary:hover{
+    transform: scale(1.1);
+    box-shadow: 0 3px 20px;
+    background-color: aquamarine;
+}
+
+.section{
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section h2{
+    font-size: 2rem;
+    margin-top: 8px;
+    text-align: center;
+    color: rgb(58, 58, 58);
+}
+
+.skill-list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-top: 8px;
+}
+
+.skill-card{
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 0;
+}
+
+.skill-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 5px;
+}
+
+.skill-card h3{
+    margin-bottom: 5px;
+    color: black;
+}
+
+.proyek-grid{
+    background: white;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2ram;
+}
+
+.proyek-card{
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.proyek-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 5px;
+}
+
+.foto-profil{
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 2rem;
+    border: 2px solid;
+}
+
+.proyek-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.proyek-card h3{
+    padding: 1rem;
+    color: black;
+}
+
+.proyek-card p{
+    padding: 0 1.5rem 1rem;
+}
+
+.proyek-card .btn{
+    border-radius: 10px;
+    width: 80%;
+    margin: 1rem;
+    background-color: black;
+    color: azure;
+}
+
+.tabel-pengalaman{
+    width: 100%;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    border-collapse: collapse;
+    overflow: hidden;
+    box-shadow: 0 4px 5px;
+}
+
+.tabel-pengalaman thead{
+    background-color: rgb(0, 0, 0);
+
+}
+
+.tabel-pengalaman tbody{
+    color: black;
+}
+
+.tabel-pengalaman th{
+    padding: 1rem;
+    text-align: left;
+}
+
+.tabel-pengalaman td{
+    padding: 1rem;
+}
+
+.tabel-pengalaman tbody tr:nth-child(even){
+    background-color: aquamarine;
+}
+
+.tabel-pengalaman tbody tr:hover{
+    background-color: aqua;
+}
+
+.form-kontak{
+    max-width: 600px;
+    background-color: rgb(221, 221, 221);
+    margin: 0 auto;
+    padding: 2rem;
+    box-shadow: 1px 1px 1px;
+    border-radius: 10px;
+}
+
+.form-group{
+    margin-bottom: 1rem;
+}
+
+.form-group label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea{
+    width: 100%;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    outline: none;
+    border-color: rgb(116, 139, 240);
+    box-shadow: 0 0 3px rgb(205, 245, 255);
+}
+
+#footer{
+    background-color: rgb(29, 29, 73);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+#footer p{
+    margin-bottom: 0.5rem;
+
+}
+
+#footer .sosmed{
+    color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
